@@ -3,7 +3,7 @@ import { createClient } from "@supabase/supabase-js";
 
 const client = createClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL! as string, //public url
-    process.env.NEXT_SUPABASE_SERVICE_ROLE_KEY! as string //secret key from supabase
+    process.env.SUPABASE_SERVICE_ROLE_KEY! as string //secret key from supabase
 )
 
 async function seed() {
